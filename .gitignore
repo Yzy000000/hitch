@@ -1,29 +1,40 @@
-# Compiled class file
+# Java
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-.idea/
-
-# Package Files #
-#*.jar
+*.jar
 *.war
-*.nar
 *.ear
-*.zip
-*.tar.gz
-*.rar
+target/
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-
-.DS_Store
-
-**/target
+# IDE
+.idea/
+*.iml
+.vscode/
 *.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+dependency-reduced-pom.xml
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+
+# Build
+out/
+build/
+
+# Node modules (wechatapp)
+node_modules/
+wechatapp/unpackage/
+
+# Temp
+*.tmp
+*.bak
+rename_pkg.ps1
+rename_heima.py

@@ -7,8 +7,8 @@ spring:
     name: hitch-payment-server
   cloud:
     nacos:
-      server-addr: 192.168.64.100:8848
+      server-addr: 
       config:
-        server-addr: 192.168.64.100:8848
+        server-addr: 
         prefix: taxi-feign-common
         file-extension: yaml

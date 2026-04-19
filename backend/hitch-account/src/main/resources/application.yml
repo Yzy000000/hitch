@@ -1,6 +1,6 @@
 spring:
   redis:
-    host: 192.168.64.100
+    host: ${MIDDLEWARE_HOST:localhost}
     port: 6379
     timeout: 1000
     jedis:
@@ -10,6 +10,9 @@ spring:
         max-idle: 500
         min-idle: 0
 
+# 百度AI人脸识别配置（需替换为自己的密钥）
 baidu:
-  apikey: 3mWHEPREHzAxeCRq3z6xb8bR
-  secretkey: 33fUD7ztZm1v5uBIwiKZFICPIbcXhgju
+  ai:
+    app-id: ${BAIDU_AI_APP_ID:your-app-id}
+    api-key: ${BAIDU_AI_API_KEY:your-api-key}
+    secret-key: ${BAIDU_AI_SECRET_KEY:your-secret-key}
